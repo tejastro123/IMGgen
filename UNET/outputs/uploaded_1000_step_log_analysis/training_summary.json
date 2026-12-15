@@ -1,0 +1,17 @@
+{
+  "rows": 1000,
+  "first_step": 1,
+  "last_step": 1000,
+  "first_window_size": 100,
+  "last_window_size": 100,
+  "first_window_mean_loss": 0.9370121806999999,
+  "last_window_mean_loss": 0.06798846239999999,
+  "minimum_loss": 0.04234966,
+  "maximum_loss": 1.07415166,
+  "non_finite_loss_rows_removed": 0,
+  "mean_grad_norm": 0.52772677163,
+  "last_grad_norm": 0.31064165,
+  "first_learning_rate": 4e-07,
+  "last_learning_rate": 1e-05,
+  "plot": "outputs/uploaded_1000_step_log_analysis/training_diagnostics.png"
+}

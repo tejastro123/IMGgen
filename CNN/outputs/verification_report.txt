@@ -1,0 +1,31 @@
+IMAGEGEN-AI — Lesson 04 Verification Report
+============================================
+
+Automated tests
+---------------
+Command: python -m pytest -q
+Result: 8 passed
+
+Compilation
+-----------
+Command: python -m compileall -q src scripts tests
+Result: passed
+
+End-to-end smoke test
+---------------------
+Command: python scripts/model_smoke_test.py --device cpu --batch-size 2 --steps 3
+Result: completed successfully
+Device: CPU (the execution environment used for package verification has no CUDA device)
+Input: [2, 3, 32, 32]
+Diffusion indices: 1000
+Trainable parameters: 464,707
+Loss values: 1.0390766859, 0.9426922798, 0.8262040019
+Loss finite: true
+
+Interpretation
+--------------
+These checks verify tensor-shape contracts, timestep-conditioning pathways,
+finite forward/backward computations, and an optimizer update using synthetic
+CIFAR-shaped tensors. They do not demonstrate CIFAR-10 convergence, image
+quality, or measured performance on an NVIDIA RTX 4050. Run the CUDA smoke test
+on the target laptop before choosing real-training batch sizes.

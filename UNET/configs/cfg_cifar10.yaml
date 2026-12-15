@@ -1,0 +1,29 @@
+project:
+  name: IMAGEGEN-D1-CFG
+  lesson: 11
+  task: classifier_free_guidance_evaluation
+  dataset: CIFAR10
+  image_shape: [3, 32, 32]
+
+checkpoint:
+  source_lesson: 10
+  type: class_conditional
+  weights: ema
+  note: Must contain config.model, config.diffusion, model and ema.model.
+
+sampling:
+  sampler: DDIM
+  inference_steps: 50
+  eta: 0.0
+  guidance_scales: [0.0, 0.5, 1.0, 1.5, 2.0, 3.0, 5.0]
+  guidance_rescale: 0.0
+  batch_mode: sequential
+  batch_size: 2
+  seed: 1234
+
+research:
+  fixed_initial_noise_across_scales: true
+  fixed_class_labels_across_scales: true
+  compare_online_and_ema_separately: true
+  report_sample_fidelity_and_class_adherence: true
+  do_not_select_best_scale_from_single_seed_only: true

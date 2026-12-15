@@ -1,0 +1,16 @@
+{
+  "device": "cuda",
+  "seed": 1234,
+  "batch_size": 2,
+  "image_size": 32,
+  "base_channels": 32,
+  "trainable_parameters": 1862371,
+  "optimizer_steps": 3,
+  "losses": [
+    1.1689313650131226,
+    1.1365501880645752,
+    1.0618407726287842
+  ],
+  "cuda_peak_memory_mb": 52.73,
+  "note": "Synthetic-data smoke test only; not a CIFAR-10 training result."
+}

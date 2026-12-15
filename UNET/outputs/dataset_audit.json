@@ -1,0 +1,56 @@
+{
+  "classes": {
+    "airplane": {
+      "real": 1000,
+      "generated": 636
+    },
+    "automobile": {
+      "real": 1000,
+      "generated": 2
+    },
+    "bird": {
+      "real": 1000,
+      "generated": 2
+    },
+    "cat": {
+      "real": 1000,
+      "generated": 2
+    },
+    "deer": {
+      "real": 1000,
+      "generated": 2
+    },
+    "dog": {
+      "real": 1000,
+      "generated": 2
+    },
+    "frog": {
+      "real": 1000,
+      "generated": 2
+    },
+    "horse": {
+      "real": 1000,
+      "generated": 2
+    },
+    "ship": {
+      "real": 1000,
+      "generated": 2
+    },
+    "truck": {
+      "real": 1000,
+      "generated": 2
+    }
+  },
+  "unreadable": {
+    "real": [],
+    "generated": []
+  },
+  "coverage": {
+    "real": 10,
+    "generated": 10,
+    "total": 10
+  },
+  "balanced_generated_counts": false,
+  "balanced_real_counts": true,
+  "warning": "Folder presence and image readability do not prove that images depict their assigned class."
+}

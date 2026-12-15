@@ -1,0 +1,18 @@
+project:
+  name: IMAGEGEN-D1
+  lesson: 10
+  task: gaussian_noise_space_interpolation
+
+interpolation:
+  method: slerp
+  frames: 9
+  seed_a: 1234
+  seed_b: 5678
+  ddim_steps: 50
+  eta: 0.0
+  weights: ema
+
+image:
+  channels: 3
+  height: 32
+  width: 32

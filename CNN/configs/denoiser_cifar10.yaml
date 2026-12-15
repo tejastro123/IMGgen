@@ -1,0 +1,32 @@
+project: IMAGEGEN-AI
+lesson: 04
+experiment: time_conditioned_residual_cnn_baseline
+model:
+  name: TimeConditionedDenoiser
+  in_channels: 3
+  out_channels: 3
+  base_channels: 64
+  num_res_blocks: 4
+  time_embedding_dim: 128
+  time_hidden_dim: 256
+  num_timesteps: 1000
+  dropout: 0.0
+  norm_groups: 8
+diffusion:
+  schedule: linear
+  beta_start: 0.0001
+  beta_end: 0.02
+  prediction_type: epsilon
+training_smoke_test:
+  batch_size: 2
+  image_size: 32
+  optimizer: AdamW
+  learning_rate: 0.0002
+  gradient_clip_norm: 1.0
+  steps: 3
+  note: Synthetic tensors validate the training path; they are not a quality benchmark.
+hardware:
+  target_gpu: NVIDIA RTX 4050 Laptop GPU
+  vram_gb: 6
+  recommended_real_training_batch_size_start: 8
+  amp: optional_after_fp32_validation

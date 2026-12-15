@@ -1,0 +1,18 @@
+{
+  "device": "cuda",
+  "batch_size": 2,
+  "image_shape": [
+    3,
+    32,
+    32
+  ],
+  "num_timesteps": 1000,
+  "parameter_count": 464707,
+  "steps": 3,
+  "losses": [
+    1.0423654317855835,
+    0.9581677913665771,
+    0.8233954310417175
+  ],
+  "finite_loss": true
+}

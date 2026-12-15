@@ -1,0 +1,3 @@
+# Override fragment for Lesson 10 class_conditional_cifar10.yaml.
+training:
+  class_drop_probability: 0.20

@@ -1,0 +1,17 @@
+{
+  "rows": 95800,
+  "first_step": 1,
+  "last_step": 95800,
+  "first_window_size": 100,
+  "last_window_size": 100,
+  "first_window_mean_loss": 0.9414653676,
+  "last_window_mean_loss": 0.0334284799,
+  "minimum_loss": 0.00182792,
+  "maximum_loss": 1.08180031,
+  "non_finite_loss_rows_removed": 0,
+  "mean_grad_norm": 0.1318909961492693,
+  "last_grad_norm": 0.07310478,
+  "first_learning_rate": 4e-07,
+  "last_learning_rate": 1.03951e-05,
+  "plot": "outputs\\lesson08_diagnostics\\training_diagnostics.png"
+}

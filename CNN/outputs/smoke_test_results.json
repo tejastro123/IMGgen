@@ -1,0 +1,18 @@
+{
+  "device": "cpu",
+  "batch_size": 2,
+  "image_shape": [
+    3,
+    32,
+    32
+  ],
+  "num_timesteps": 1000,
+  "parameter_count": 464707,
+  "steps": 3,
+  "losses": [
+    1.0390766859054565,
+    0.9426922798156738,
+    0.8262040019035339
+  ],
+  "finite_loss": true
+}

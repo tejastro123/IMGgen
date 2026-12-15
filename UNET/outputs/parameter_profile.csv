@@ -1,0 +1,5 @@
+base_channels,channel_widths,trainable_parameters,float32_parameter_mib
+8,"8,16,32",221091,0.843
+16,"16,32,64",875587,3.340
+24,"24,48,96",1963491,7.490
+32,"32,64,128",3484803,13.293

@@ -1,0 +1,7 @@
+sampler,steps,eta,weights,seed,num_images,batch_size,elapsed_seconds,seconds_per_image,images_file,device
+ddpm,1000,ddpm_native,ema,1234,4,1,64.127781,16.031945,ddpm_1000_steps.png,cuda
+ddim,10,0.0,ema,1234,4,1,0.698772,0.174693,ddim_10_steps.png,cuda
+ddim,20,0.0,ema,1234,4,1,1.305157,0.326289,ddim_20_steps.png,cuda
+ddim,50,0.0,ema,1234,4,1,2.966196,0.741549,ddim_50_steps.png,cuda
+ddim,100,0.0,ema,1234,4,1,5.646367,1.411592,ddim_100_steps.png,cuda
+ddim,250,0.0,ema,1234,4,1,17.470287,4.367572,ddim_250_steps.png,cuda

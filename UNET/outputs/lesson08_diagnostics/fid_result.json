@@ -1,0 +1,13 @@
+{
+  "metric": "TorchMetrics FrechetInceptionDistance",
+  "fid": 0.8532465152218203,
+  "feature_dimension": 64,
+  "num_real": 16,
+  "num_generated": 16,
+  "real_split": "CIFAR-10 test",
+  "weights": "ema",
+  "checkpoint_step": 54700,
+  "seed": 1234,
+  "device": "cuda",
+  "protocol_note": "Exploratory result; do not compare across feature dimensions, sample counts, or implementations."
+}

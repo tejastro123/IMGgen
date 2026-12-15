@@ -1,0 +1,4 @@
+# Override fragment for Lesson 10 class_conditional_cifar10.yaml.
+# Copy the full Lesson 10 config, then set this value under `training`.
+training:
+  class_drop_probability: 0.05

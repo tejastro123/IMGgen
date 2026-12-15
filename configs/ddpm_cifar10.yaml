@@ -1,0 +1,36 @@
+project: IMAGEGEN-AI
+lesson: 02
+experiment: forward_process_schedule_comparison
+model_family: DDPM
+stage: mathematical_foundations
+
+# The first model will use 32x32 RGB CIFAR-10 images normalized to [-1, 1].
+dataset:
+  name: CIFAR10
+  root: ./data
+  split: train
+  image_size: 32
+  channels: 3
+  normalization: [-1, 1]
+
+forward_process:
+  num_steps: 1000
+  schedule_candidates:
+    - linear
+    - cosine
+  linear:
+    beta_start: 0.0001
+    beta_end: 0.02
+  cosine:
+    offset: 0.008
+    beta_max: 0.999
+
+reproducibility:
+  seed: 42
+  initial_math_dtype: float32
+
+hardware:
+  preferred_device: cuda
+  target_gpu: NVIDIA RTX 4050 Laptop GPU
+  target_vram_gb: 6
+  cpu_fallback: true

@@ -1,0 +1,61 @@
+IMAGEGEN-AI — Lesson 06 Verification Report
+===========================================
+
+Environment used for package validation
+---------------------------------------
+Python: 3.13.5
+PyTorch: 2.10.0+cpu
+CUDA available in validation container: False
+
+Automated tests
+---------------
+Command: PYTHONPATH=src pytest -q
+Result: 11 passed
+
+Smoke test A (compact width)
+----------------------------
+Command: PYTHONPATH=src python scripts/smoke_test.py --device cpu --batch-size 1 --base-channels 8
+Result: PASSED
+Trainable parameters: 221,091
+Input shape: (1, 3, 32, 32)
+Output shape: (1, 3, 32, 32)
+Forward pass, epsilon loss, backward pass, gradient clipping, optimizer update: completed
+
+Smoke test B (research width 16)
+--------------------------------
+Command: PYTHONPATH=src python scripts/smoke_test.py --device cpu --batch-size 1 --base-channels 16
+Result: PASSED
+Trainable parameters: 875,587
+Input shape: (1, 3, 32, 32)
+Output shape: (1, 3, 32, 32)
+Forward pass, epsilon loss, backward pass, gradient clipping, optimizer update: completed
+
+Default-width shape verification
+--------------------------------
+Configuration: base_channels=32, channel_mults=(1, 2, 4), num_res_blocks=2,
+              attention_levels=(1, 2), num_heads=4
+Trainable parameters: 3,484,803
+Input shape: (1, 3, 32, 32)
+Output shape: (1, 3, 32, 32)
+Output finite: True
+
+Selected profile
+----------------
+Profiled base width: 16
+Trainable parameters: 875,587
+Output shape: (1, 3, 32, 32)
+Activation-shape records: 102
+
+Not executed
+------------
+- CUDA/RTX 4050 benchmarking: CUDA is unavailable in this validation container.
+- CIFAR-10 download and sustained training: not run in this validation pass.
+- Reverse diffusion and sample-quality evaluation: not part of Lesson 06 implementation.
+
+Interpretation
+--------------
+The package has passed unit tests and CPU smoke checks for model shape, attention,
+timestep conditioning, gradient flow, DDPM noising, and epsilon-loss optimization.
+These checks establish implementation-level correctness only. They do not establish
+sample quality or training convergence. Run GPU profiling and CIFAR-10 experiments
+on the target Windows/RTX 4050 environment and preserve the resulting logs.

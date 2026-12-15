@@ -1,0 +1,33 @@
+project:
+  name: IMAGEGEN-D1
+  lesson: 09
+  purpose: ddim_sampling_and_speed_quality_comparison
+
+checkpoint:
+  source_lesson: IMAGEGEN-AI-Lesson-07
+  model_type: DiffusionUNet
+  prediction_type: epsilon
+  image_shape: [3, 32, 32]
+
+sampling:
+  method: ddim
+  training_timesteps: 1000
+  inference_steps: 50
+  timestep_spacing: uniform
+  eta: 0.0
+  clip_denoised: true
+  weights: ema
+  seed: 1234
+  batch_size: 1
+
+benchmark:
+  ddim_steps: [10, 20, 50, 100, 250]
+  include_full_ddpm: true
+  num_images: 4
+  batch_size: 1
+  eta: 0.0
+
+notes:
+  - This configuration is for inference only; it does not change training weights.
+  - Use the exact schedule configuration saved inside the Lesson 07 checkpoint.
+  - Record GPU, driver, PyTorch, batch size, seed, and checkpoint step with results.

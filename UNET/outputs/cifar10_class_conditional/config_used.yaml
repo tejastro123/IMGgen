@@ -1,0 +1,49 @@
+project:
+  name: IMAGEGEN-D1-CC
+  lesson: 10
+  task: class_conditional_cifar10_ddpm
+model:
+  num_classes: 10
+  in_channels: 3
+  base_channels: 32
+  channel_mults:
+  - 1
+  - 2
+  - 4
+  num_res_blocks: 2
+  attention_levels:
+  - 1
+  - 2
+  num_heads: 4
+  dropout: 0.0
+  time_dim: 128
+diffusion:
+  timesteps: 1000
+  beta_start: 0.0001
+  beta_end: 0.02
+  schedule: linear
+  prediction_type: epsilon
+training:
+  batch_size: 2
+  gradient_accumulation_steps: 4
+  max_optimizer_steps: 50000
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  warmup_steps: 500
+  min_lr_ratio: 0.1
+  gradient_clip_norm: 1.0
+  mixed_precision: true
+  ema_decay: 0.999
+  class_drop_probability: 0.1
+  num_workers: 0
+  log_every_steps: 50
+  checkpoint_every_steps: 1000
+  seed: 42
+data:
+  name: CIFAR10
+  image_size: 32
+  channels: 3
+  normalization:
+  - -1
+  - 1
+  horizontal_flip: false

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Datasets (CIFAR-10)
+data/
+*.tar.gz
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Evaluation samples (regenerable, ~10k images)
+evaluation_data/

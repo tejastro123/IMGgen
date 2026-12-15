@@ -1,0 +1,77 @@
+[
+  {
+    "layer": 1,
+    "receptive_field": 3,
+    "jump": 1
+  },
+  {
+    "layer": 2,
+    "receptive_field": 5,
+    "jump": 1
+  },
+  {
+    "layer": 3,
+    "receptive_field": 7,
+    "jump": 1
+  },
+  {
+    "layer": 4,
+    "receptive_field": 9,
+    "jump": 1
+  },
+  {
+    "layer": 5,
+    "receptive_field": 11,
+    "jump": 1
+  },
+  {
+    "layer": 6,
+    "receptive_field": 13,
+    "jump": 2
+  },
+  {
+    "layer": 7,
+    "receptive_field": 17,
+    "jump": 2
+  },
+  {
+    "layer": 8,
+    "receptive_field": 21,
+    "jump": 2
+  },
+  {
+    "layer": 9,
+    "receptive_field": 25,
+    "jump": 2
+  },
+  {
+    "layer": 10,
+    "receptive_field": 29,
+    "jump": 2
+  },
+  {
+    "layer": 11,
+    "receptive_field": 33,
+    "jump": 4
+  },
+  {
+    "layer": 12,
+    "receptive_field": 41,
+    "jump": 4
+  },
+  {
+    "layer": 13,
+    "receptive_field": 49,
+    "jump": 4
+  },
+  {
+    "layer": 14,
+    "receptive_field": 57,
+    "jump": 4
+  },
+  {
+    "layer": 15,
+    "receptive_field": 65,
+    "jump": 4
+  }
+]

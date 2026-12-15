@@ -1,0 +1,70 @@
+{
+  "metric": "class_conditional_fid",
+  "mode": "clean",
+  "per_class": {
+    "airplane": {
+      "fid": 176.62329941355105,
+      "real_count": 1000,
+      "generated_count": 636,
+      "status": "computed"
+    },
+    "automobile": {
+      "fid": 379.98223310434935,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "bird": {
+      "fid": 398.06836825450006,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "cat": {
+      "fid": 452.22827008251966,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "deer": {
+      "fid": 402.40180385685613,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "dog": {
+      "fid": 431.35659809094915,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "frog": {
+      "fid": 413.892487521912,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "horse": {
+      "fid": 417.63316683284984,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "ship": {
+      "fid": 387.27525263100995,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    },
+    "truck": {
+      "fid": 344.77412578639576,
+      "real_count": 1000,
+      "generated_count": 2,
+      "status": "computed"
+    }
+  },
+  "macro_fid": 380.4235605574893,
+  "classes_scored": 10,
+  "classes_total": 10,
+  "warning": "FID is sample-size and preprocessing sensitive; inspect counts and use a sufficiently large evaluation set."
+}

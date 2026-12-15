@@ -1,0 +1,5 @@
+dataset: cifar10
+classes: [airplane, automobile, bird, cat, deer, dog, frog, horse, ship, truck]
+image_extensions: [.png, .jpg, .jpeg, .webp]
+fid_mode: clean
+minimum_images_warning: 1000

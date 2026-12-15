@@ -1,0 +1,43 @@
+project:
+  name: IMAGEGEN-AI
+  lesson: 05
+  experiment: multiscale_denoiser_smoke
+
+model:
+  architecture: MultiScaleDenoiser
+  input_channels: 3
+  output_channels: 3
+  base_channels: 32
+  time_embedding_dim: 128
+  normalization: GroupNorm
+  requested_groups: 8
+  residual_blocks_per_stage: 2
+  dropout: 0.0
+  upsampling: bilinear_then_convolution
+  downsampling: stride2_convolution
+
+diffusion:
+  process: DDPM
+  training_timesteps: 1000
+  beta_schedule: linear
+  beta_start: 0.0001
+  beta_end: 0.02
+  prediction_target: epsilon
+  loss: MSE
+
+training:
+  dataset: CIFAR10
+  image_size: 32
+  batch_size: 4
+  learning_rate: 0.0002
+  optimizer: AdamW
+  weight_decay: 0.0001
+  precision: float32_baseline
+  gradient_clipping: null
+  seed: 1234
+
+hardware:
+  target_gpu: NVIDIA RTX 4050 Laptop GPU
+  target_vram_gb: 6
+  recommended_initial_batch_size: 4
+  note: Increase batch size only after measuring peak VRAM on the local machine.

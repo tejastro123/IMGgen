@@ -1,0 +1,116 @@
+{
+  "input": [
+    2,
+    3,
+    32,
+    32
+  ],
+  "output": [
+    2,
+    3,
+    32,
+    32
+  ],
+  "trainable_parameters": 795763,
+  "stages": [
+    {
+      "stage": "input_conv",
+      "shape": [
+        2,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "stage": "encoder_stage_0",
+      "shape": [
+        2,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "stage": "downsample_1",
+      "shape": [
+        2,
+        32,
+        16,
+        16
+      ]
+    },
+    {
+      "stage": "encoder_stage_1",
+      "shape": [
+        2,
+        32,
+        16,
+        16
+      ]
+    },
+    {
+      "stage": "downsample_2",
+      "shape": [
+        2,
+        64,
+        8,
+        8
+      ]
+    },
+    {
+      "stage": "bottleneck",
+      "shape": [
+        2,
+        64,
+        8,
+        8
+      ]
+    },
+    {
+      "stage": "upsample_1",
+      "shape": [
+        2,
+        32,
+        16,
+        16
+      ]
+    },
+    {
+      "stage": "decoder_stage_1",
+      "shape": [
+        2,
+        32,
+        16,
+        16
+      ]
+    },
+    {
+      "stage": "upsample_0",
+      "shape": [
+        2,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "stage": "decoder_stage_0",
+      "shape": [
+        2,
+        16,
+        32,
+        32
+      ]
+    },
+    {
+      "stage": "output_conv",
+      "shape": [
+        2,
+        3,
+        32,
+        32
+      ]
+    }
+  ]
+}

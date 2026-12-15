@@ -1,0 +1,27 @@
+project:
+  name: IMAGEGEN-D1-CFG
+  lesson: 11
+  dataset: CIFAR10
+  image_shape: [3, 32, 32]
+
+checkpoint:
+  source_lesson: 10
+  weights: ema
+
+sampling:
+  sampler: DDIM
+  inference_steps: 50
+  eta: 0.0
+  classes: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  guidance_scales: [0.0, 0.5, 1.0, 1.5, 2.0, 3.0, 5.0]
+  guidance_rescale: 0.0
+  batch_mode: sequential
+  batch_size: 2
+  seed: 1234
+
+controls:
+  reuse_initial_noise_across_scales: true
+  reuse_class_labels_across_scales: true
+  hold_checkpoint_fixed: true
+  hold_eta_fixed: true
+  hold_inference_steps_fixed: true

@@ -1,0 +1,6 @@
+metric,value
+total_parameters,875587
+input_shape,1x3x32x32
+output_shape,1x3x32x32
+attention_levels,1;2
+residual_blocks_per_level,2

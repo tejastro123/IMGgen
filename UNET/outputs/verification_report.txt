@@ -1,0 +1,14 @@
+IMAGEGEN-AI Lesson 08 — Verification Report
+
+Python compileall: PASSED
+Automated tests: 5 passed
+CLI help checks: sample_grid.py, evaluate_training_log.py, evaluate_fid.py,
+                 evaluate_precision_recall.py — PASSED
+Training-log demonstration: executed against the user's uploaded 1,000-row CSV
+FID image computation: NOT executed (torch-fidelity optional dependency not installed)
+Inception precision/recall image computation: NOT executed (pretrained weights require runtime download)
+DDPM sample-grid generation: NOT executed (requires user's trained checkpoint)
+CUDA profiling: NOT executed in this environment
+
+The package verifies evaluation utilities and interfaces. It does not claim that the user's
+trained model has passed image-quality evaluation; those results require the checkpoint.

@@ -1,0 +1,4 @@
+base_channels,parameters,batch_size,image_size,device,mean_forward_ms,peak_cuda_allocated_mb
+8,487291,2,32,cuda,3.899,10.63
+16,795763,2,32,cuda,3.983,12.42
+32,1862371,2,32,cuda,4.05,18.25

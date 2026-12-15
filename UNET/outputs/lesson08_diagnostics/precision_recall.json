@@ -1,0 +1,16 @@
+{
+  "metric": "k-NN manifold precision and recall",
+  "precision": 0.8125,
+  "recall": 0.625,
+  "k": 3,
+  "feature_extractor": "TorchVision Inception-v3 pretrained ImageNet pool features (2048-D)",
+  "preprocessing": "RGB [0,1], bilinear antialiased resize to 299x299, ImageNet normalization",
+  "num_real": 16,
+  "num_generated": 16,
+  "real_split": "CIFAR-10 test",
+  "weights": "ema",
+  "checkpoint_step": 55800,
+  "seed": 1234,
+  "device": "cuda",
+  "protocol_note": "Internal protocol; values are sensitive to feature extractor, sample count, k, and preprocessing."
+}

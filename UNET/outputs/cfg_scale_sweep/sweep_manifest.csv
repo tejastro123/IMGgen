@@ -1,0 +1,8 @@
+guidance_scale,guidance_rescale,weights,steps,eta,seed,classes,output_file
+0.0,0.0,ema,50,0.0,1234,airplane;automobile;bird;cat;deer;dog;frog;horse;ship;truck,cfg_scale_0.png
+0.5,0.0,ema,50,0.0,1234,airplane;automobile;bird;cat;deer;dog;frog;horse;ship;truck,cfg_scale_0.5.png
+1.0,0.0,ema,50,0.0,1234,airplane;automobile;bird;cat;deer;dog;frog;horse;ship;truck,cfg_scale_1.png
+1.5,0.0,ema,50,0.0,1234,airplane;automobile;bird;cat;deer;dog;frog;horse;ship;truck,cfg_scale_1.5.png
+2.0,0.0,ema,50,0.0,1234,airplane;automobile;bird;cat;deer;dog;frog;horse;ship;truck,cfg_scale_2.png
+3.0,0.0,ema,50,0.0,1234,airplane;automobile;bird;cat;deer;dog;frog;horse;ship;truck,cfg_scale_3.png
+5.0,0.0,ema,50,0.0,1234,airplane;automobile;bird;cat;deer;dog;frog;horse;ship;truck,cfg_scale_5.png
